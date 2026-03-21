@@ -1,0 +1,5 @@
+{
+  "name": "FastScribe",
+  "description": "A fast and beautiful video transcription app that extracts audio locally using FFmpeg to save bandwidth, then transcribes it accurately using OpenAI Whisper.",
+  "requestFramePermissions": []
+}
